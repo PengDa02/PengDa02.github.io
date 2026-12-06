@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Da Peng</title>
+    <meta name="description" content="Da Peng is a PhD student at Xi'an Jiaotong University researching large vision language models and native vision agents.">
     <style>
         :root {
             color-scheme: light;
@@ -744,6 +745,93 @@
             .wordmark span { display: none; }
         }
 
+        :root {
+            --preview-heading: clamp(22px, 2.1vw, 28px);
+            --preview-body: 16px;
+            --preview-meta: 13px;
+            --preview-measure: 68ch;
+        }
+
+        html, body { overflow-x: clip; }
+
+        .eyebrow, .nav-note, nav button span,
+        .editorial-section .section-index {
+            display: none;
+        }
+
+        .hero { padding-block: 80px 72px; }
+        .header-info h1 {
+            min-width: 0;
+            overflow-wrap: break-word;
+            text-wrap: balance;
+        }
+        .research-line { font-size: 20px; line-height: 1.5; }
+        .affiliation { font-size: 14px; }
+        .contact { margin-top: 28px; font-size: 13px; }
+        .contact a { border-bottom-color: var(--hero-line); }
+        .contact a span { display: none; }
+        nav { gap: 32px; }
+        nav button { font-size: 14px; }
+
+        .container { padding-top: 64px; }
+        .editorial-section { padding-bottom: 56px; }
+        .editorial-section + .editorial-section { padding-top: 48px; }
+        .editorial-section .section-title {
+            min-width: 0;
+            overflow-wrap: break-word;
+            text-wrap: balance;
+            font-size: var(--preview-heading);
+        }
+        .about-copy {
+            max-width: var(--preview-measure);
+            font-size: var(--preview-body);
+            line-height: 1.75;
+        }
+        .about-copy .intro-lead {
+            font-size: var(--preview-body);
+            line-height: 1.75;
+            letter-spacing: normal;
+            font-weight: 500;
+        }
+        .news-list li { font-size: var(--preview-body); }
+        .news-list time {
+            padding-top: 3px;
+            font: var(--preview-meta)/1.6 var(--font-main);
+            font-variant-numeric: tabular-nums;
+        }
+        .timeline .exp-time {
+            padding-top: 3px;
+            font: var(--preview-meta)/1.6 var(--font-main);
+            font-variant-numeric: tabular-nums;
+        }
+        .timeline .exp-role {
+            max-width: var(--preview-measure);
+            font-size: var(--preview-body);
+            line-height: 1.65;
+        }
+
+        footer {
+            font: var(--preview-meta)/1.7 var(--font-main);
+            font-variant-numeric: tabular-nums;
+        }
+        .footer-top a span { display: none; }
+
+        @media (max-width: 960px) {
+            .about-section { padding-left: 0; }
+        }
+
+        @media (max-width: 680px) {
+            .hero { padding-block: 72px 36px; }
+            .research-line { font-size: 18px; }
+            .affiliation, .contact { font-size: 13px; }
+            .container { padding-top: 40px; }
+            .editorial-section { padding-bottom: 40px; }
+            .editorial-section + .editorial-section { padding-top: 36px; }
+            .editorial-section .section-title { font-size: 24px; }
+            .about-copy, .about-copy .intro-lead, .timeline .exp-role { font-size: 16px; }
+            .news-list li { grid-template-columns: 78px minmax(0, 1fr); gap: 16px; font-size: 16px; }
+        }
+
     </style>
 </head>
 <body>
@@ -768,7 +856,6 @@
 
     <header class="hero">
         <div class="header-info">
-            <p class="eyebrow">Vision / Language / Agents</p>
             <h1>Da Peng<span class="name-period" aria-hidden="true">.</span></h1>
             <p class="research-line">Researcher in LVLMs &amp; Native Vision Agents</p>
             <p class="affiliation">PhD Student, Xi'an Jiaotong University</p>
@@ -847,9 +934,6 @@
             </ul>
         </div>
 
-        <div class="about-section">
-            <p><em>More content will be added here soon...</em></p>
-        </div>
     </section>
 
     <section id="section-work" class="section" aria-labelledby="nav-work">
@@ -864,7 +948,21 @@
             </p>
         </div>
         <article class="publication">
-            <div class="publication-meta"><span>Blog</span><span class="publication-number" aria-hidden="true">01</span></div>
+            <div class="publication-meta"><span>Preprint</span><span class="publication-number" aria-hidden="true">01</span></div>
+            <div class="publication-body">
+                <h3>AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?</h3>
+                <p class="authors">
+                    Pengfei Zhou, Yixing Ma, Weidong Tang, Hexin Wang, Shuo Liang, Yi Zhang, Ruizhi Qiu, Meng Luo, Yanlin Li, Hongzhan Lin, Bowen Li, Jiancheng Pan, Zhongjie Lao, Qinglong Cao, Zhengfeiyang Zhang, Haoyuan Chen, Bin Xu, Yingxuan Ren, Xiaoda Yang, Yuhui Xie, Jianye Pang, Siyao Wang, Chongbin Yu, Siyuan Ma, Jiachen Luo, Jiaqi Lang, Run Liu, Longtao Wu, Shusheng Li, Zeyu Yan, <span class="me">Da Peng</span>, Xiao Cui, Zhaokai Wang, Mingyang Wang, Suhan Duan, Anqi Li, Jiangming Wang, Yixu Huang, Lekang Jiang, Yaxi Qu, Wentong Zhao, Chunlin Liu, Mo Zhang, Shengrui Han, Xinfeng Yang, Ruilin Tang, Zhenglin Wan, Yeying Jin, Kaipeng Zhang, Wangbo Zhao, Yang You.
+                </p>
+                <p class="venue">
+                    <a href="https://arxiv.org/pdf/2611.38800" target="_blank" rel="noopener">Paper</a>
+                    <a href="https://github.com/InfRec-Cardinal/AAAWorld" target="_blank" rel="noopener">Code</a>
+                </p>
+            </div>
+        </article>
+
+        <article class="publication">
+            <div class="publication-meta"><span>Blog</span><span class="publication-number" aria-hidden="true">02</span></div>
             <div class="publication-body">
                 <h3>Qwen4-Max: Your New Teammate Has Arrived</h3>
                 <p class="authors">Qwen Team</p>
@@ -875,23 +973,12 @@
         </article>
 
         <article class="publication">
-            <div class="publication-meta"><span>Blog</span><span class="publication-number" aria-hidden="true">02</span></div>
+            <div class="publication-meta"><span>Blog</span><span class="publication-number" aria-hidden="true">03</span></div>
             <div class="publication-body">
                 <h3>Qwen3.8-Max: A New Bar for Coding and Cowork</h3>
                 <p class="authors">Qwen Team</p>
                 <p class="venue">
                     <a href="https://qwen.ai/blog?id=qwen3.8" target="_blank" rel="noopener">Blog</a>
-                </p>
-            </div>
-        </article>
-
-        <article class="publication">
-            <div class="publication-meta"><span>Blog</span><span class="publication-number" aria-hidden="true">03</span></div>
-            <div class="publication-body">
-                <h3>Qwen3.7-Plus: Multimodal Agent Intelligence</h3>
-                <p class="authors">Qwen Team</p>
-                <p class="venue">
-                    <a href="https://qwen.ai/blog?id=qwen3.7-plus" target="_blank" rel="noopener">Blog</a>
                 </p>
             </div>
         </article>
@@ -912,7 +999,18 @@
         </article>
 
         <article class="publication">
-            <div class="publication-meta"><span>CVPR 2026</span><span class="publication-number" aria-hidden="true">05</span></div>
+            <div class="publication-meta"><span>Blog</span><span class="publication-number" aria-hidden="true">05</span></div>
+            <div class="publication-body">
+                <h3>Qwen3.7-Plus: Multimodal Agent Intelligence</h3>
+                <p class="authors">Qwen Team</p>
+                <p class="venue">
+                    <a href="https://qwen.ai/blog?id=qwen3.7-plus" target="_blank" rel="noopener">Blog</a>
+                </p>
+            </div>
+        </article>
+
+        <article class="publication">
+            <div class="publication-meta"><span>CVPR 2026</span><span class="publication-number" aria-hidden="true">06</span></div>
             <div class="publication-body">
                 <h3>FlexiVideo: Variation-Aware Temporal Dynamics Modeling for Efficient Video Understanding</h3>
                 <p class="authors">
@@ -926,7 +1024,7 @@
         </article>
 
         <article class="publication">
-            <div class="publication-meta"><span>Preprint</span><span class="publication-number" aria-hidden="true">06</span></div>
+            <div class="publication-meta"><span>Preprint</span><span class="publication-number" aria-hidden="true">07</span></div>
             <div class="publication-body">
                 <h3>Will Pre-Training Ever End? A First Step Toward Next-Generation Foundation MLLMs via Self-Improving Systematic Cognition</h3>
                 <p class="authors">
@@ -969,7 +1067,7 @@
     
     <footer>
         <div class="footer-top">
-            <span>Last updated: November 19, 2026</span>
+            <span>Last updated: December 6, 2026</span>
             <a href="#" onclick="window.scrollTo({top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); return false;">Back to top <span aria-hidden="true">↑</span></a>
         </div>
         <span>&copy; <span id="year"></span> MetaPDa. All rights reserved.</span>
